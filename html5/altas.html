@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Altas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header><h1>Alta de Equipos</h1></header>
+    <div class="container">
+        <a href="index.html" class="btn btn-secondary">← Volver</a>
+        
+        <form id="form-altas" style="margin-top:20px;">
+            <div class="form-grid">
+                <input type="text" id="id" class="form-control" placeholder="ID Inventario" required>
+                <input type="text" id="descripcion" class="form-control" placeholder="Descripción (Ej. Laptop)" required>
+                <input type="text" id="marca" class="form-control" placeholder="Marca" required>
+                <input type="text" id="modelo" class="form-control" placeholder="Modelo" required>
+                <input type="text" id="serie" class="form-control" placeholder="No. Serie" required>
+                <div>
+                    <label>Fecha de Alta:</label>
+                    <input type="date" id="fecha" class="form-control" required>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Guardar Equipo</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

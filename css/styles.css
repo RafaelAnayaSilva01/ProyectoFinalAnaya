@@ -1,0 +1,47 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --success: #27ae60;
+    --danger: #e74c3c;
+    --warning: #f1c40f;
+    --light: #f8f9fa;
+    --dark: #343a40;
+}
+
+body { font-family: 'Segoe UI', system-ui, sans-serif; background-color: #eef2f3; margin: 0; color: var(--dark); }
+
+header { background: var(--primary); color: white; padding: 1rem; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+.container { max-width: 1000px; margin: 30px auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+
+/* Navegación */
+.nav-bar { display: flex; gap: 10px; margin-bottom: 20px; border-bottom: 2px solid var(--light); padding-bottom: 15px; }
+.btn { padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s; text-decoration: none; display: inline-block; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-secondary { background: #95a5a6; color: white; }
+.btn:hover { opacity: 0.9; transform: translateY(-1px); }
+
+/* Formularios y Búsqueda */
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 20px; }
+.form-control { width: 100%; padding: 12px; border: 1px solid #ced4da; border-radius: 6px; box-sizing: border-box; }
+.search-bar { margin-bottom: 20px; padding: 10px; border: 2px solid var(--accent); border-radius: 25px; width: 100%; max-width: 400px; display: block; }
+
+/* Tabla y Estados */
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+th { background-color: var(--primary); color: white; }
+
+/* Badges para estados (Reemplazo de estilos inline) */
+.badge { padding: 5px 10px; border-radius: 12px; font-size: 0.85em; font-weight: bold; }
+.badge-activo { background-color: #d4edda; color: #155724; }
+.badge-baja { background-color: #f8d7da; color: #721c24; text-decoration: line-through; }
+.badge-mant { background-color: #fff3cd; color: #856404; }
+
+/* Botones de Acción en Tabla */
+.btn-sm { padding: 6px 12px; font-size: 0.85em; margin-right: 5px; }
+.btn-danger { background: var(--danger); color: white; }
+.btn-warning { background: var(--warning); color: #333; }
+
+/* Utilidades */
+.hidden { display: none; }
+.loading { text-align: center; font-style: italic; color: var(--accent); margin: 20px 0; }
